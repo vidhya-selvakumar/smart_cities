@@ -1,0 +1,15 @@
+<div class="container py-4">
+
+<h2>Edit {{table}}</h2>
+
+<form method="post">
+
+{% for field in fields %}
+<input name="{{field}}" value="{{data[field]}}" class="form-control mb-2">
+{% endfor %}
+
+<button class="btn btn-success">Update</button>
+
+</form>
+
+</div>
